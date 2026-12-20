@@ -1,8 +1,13 @@
 titre: Les P'Pits, Baptême II
-date: 2026-03-23T20:30
+date: 2027-03-23T20:30:00.000Z
 lieu: Chok Théâtre
 adresse: 24 rue Bernard Palissy, 42000 Saint-Étienne
 lienReservation: https://www.helloasso.com/associations/asil-impro
-description: >-
-  Deuxième soirée de baptêmes de scène pour la promo des débutants de l'ASIL.
+description: Deuxième soirée de baptêmes de scène pour la promo des débutants de l'ASIL.
+imageFit: auto
+couleurTicket:
+  discriminant: defaut
+galeriePhotos: []
+blocsTexte: []
+actif: true
 misEnAvant: false
